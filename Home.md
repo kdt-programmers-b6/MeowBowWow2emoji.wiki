@@ -8,7 +8,8 @@
 
 ## Architecture Overview
 
-(그림 삽입 예쩡)
+![architecture](https://user-images.githubusercontent.com/92921909/163766712-d2072f36-1b1d-49b2-a4bf-d30944db340a.png)
+
 
 ## Data Source
 **AFHQ**
