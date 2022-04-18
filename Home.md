@@ -8,7 +8,8 @@
 
 ## Architecture Overview
 
-![architecture](https://user-images.githubusercontent.com/92921909/163766712-d2072f36-1b1d-49b2-a4bf-d30944db340a.png)
+![arkchitecture2](https://user-images.githubusercontent.com/92921909/163771638-1e1d5f32-3611-4340-99dd-05e321c07def.png)
+
 
 
 ## Data Source
